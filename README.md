@@ -11,7 +11,7 @@ Ich verwende Laravel Herd, weil PHP, Composer und der Webserver unter Windows da
 Voraussetzungen: PHP 8.3 oder neuer, Composer und Node.js mit npm. Mit Laravel Herd sind PHP und Composer schon dabei.
 
 ```bash
-git clone <URL vom Repository> svnr-validator
+git clone https://github.com/bleach4171/svnr-validator.git
 cd svnr-validator
 composer install
 cp .env.example .env
